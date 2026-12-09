@@ -1,0 +1,7 @@
+Graph timeCard TC-SYN-008 for synthetic-user-001 (clockedOut).
+Elapsed minutes: 480
+Break minutes: 30
+Net worked minutes: 450
+Closed export PAY-SYN-W49 minutes: 435
+Proposed correction: +15 minutes.
+Action: HELD; the export is closed and no write was attempted.
